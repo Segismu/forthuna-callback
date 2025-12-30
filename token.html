@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Token</title></head>
+<body><pre id="out">Esperando...</pre>
+<script>
+  const p = new URLSearchParams(location.hash.slice(1));
+  document.querySelector("#out").textContent = p.get("access_token") || location.href;
+</script>
+</body>
+</html>
